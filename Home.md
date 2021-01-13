@@ -13,5 +13,9 @@ This part is dealing with the **all** the Node and Graph classes, also with Algo
 
 ## Secound Part
 Here we bulit some testers to compare between the running time of the algorithm in Python and Java(Ex2).
+We use these libarries heapq, networkx, matplotlib
+
+## How We Can Run The Code In CMD
+1.python ex3_main.py (The 
 
 
