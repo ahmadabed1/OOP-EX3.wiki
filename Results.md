@@ -1,5 +1,5 @@
 We load Json Files and get the running time between Python and Java.
-We mad a comparisions on 6 differents graphs that bulit from different numbers of nodes.\
+We mad a comparisions on 6 differents graphs that bulit from different numbers of nodes.
 # Tested on: 
   **1. RAM MEMORY: 20GB** \
   **2. Intel(R) Core(TM) i5 10TH Gen(CPU)** \
