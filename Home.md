@@ -12,9 +12,9 @@ This part is dealing with the **all** the Node and Graph classes, also with Algo
    5. To plot
 
 ## Secound Part
-Here we bulit some testers to compare between the running time of the algorithm in Python and Java(Ex2).
-We use these libarries heapq, networkx, matplotlib
-You can see the results here : [Results](https://github.com/ahmadabed1/OOP-EX3/wiki/Results)
+Here we bulit some testers to compare between the running time of the algorithm in Python and Java(Ex2).\
+We use these libarries heapq, networkx, matplotlib. \
+You can see the results here : * [Results](https://github.com/ahmadabed1/OOP-EX3/wiki/Results)
 
 ## How We Can Run The Code In CMD
 **python ex3_main.py** (This command run on cmd without needing a specified compiler)
