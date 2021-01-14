@@ -17,6 +17,6 @@ We use these libarries heapq, networkx, matplotlib. \
 You can see the results here : [Results](https://github.com/ahmadabed1/OOP-EX3/wiki/Results) 
 
 ## How We Can Run The Code In CMD
-**python ex3_main.py** (This command run on cmd without needing a specified compiler)
+**python ex3_main.py** (This command run on cmd without needing a specified compiler) \
 ![WhatsApp Image 2021-01-13 at 18 10 36](https://user-images.githubusercontent.com/73169815/104602248-df2e7380-5683-11eb-8f0f-f6f2ffd0336f.jpeg)
 
